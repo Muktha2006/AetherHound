@@ -1,0 +1,242 @@
+[
+  {
+    "time_s": 10.0,
+    "channel": "RF",
+    "score_sigma": 639.81,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 10.5,
+    "channel": "RF",
+    "score_sigma": 570.68,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 11.0,
+    "channel": "RF",
+    "score_sigma": 495.5,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 11.5,
+    "channel": "RF",
+    "score_sigma": 548.99,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 12.0,
+    "channel": "RF",
+    "score_sigma": 556.35,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 12.5,
+    "channel": "RF",
+    "score_sigma": 591.03,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 13.0,
+    "channel": "RF",
+    "score_sigma": 626.14,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 13.5,
+    "channel": "RF",
+    "score_sigma": 454.49,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 14.0,
+    "channel": "RF",
+    "score_sigma": 594.58,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 14.5,
+    "channel": "RF",
+    "score_sigma": 457.28,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 15.0,
+    "channel": "RF",
+    "score_sigma": 500.81,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 15.5,
+    "channel": "RF",
+    "score_sigma": 548.23,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 16.0,
+    "channel": "RF",
+    "score_sigma": 626.24,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 16.5,
+    "channel": "RF",
+    "score_sigma": 493.12,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 17.0,
+    "channel": "RF",
+    "score_sigma": 526.07,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 17.5,
+    "channel": "RF",
+    "score_sigma": 637.68,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 18.0,
+    "channel": "RF",
+    "score_sigma": 625.76,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 18.5,
+    "channel": "RF",
+    "score_sigma": 504.09,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 19.0,
+    "channel": "RF",
+    "score_sigma": 604.81,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 19.5,
+    "channel": "RF",
+    "score_sigma": 614.71,
+    "likely_feature": "band_500-625kHz"
+  },
+  {
+    "time_s": 10.0,
+    "channel": "acoustic",
+    "score_sigma": 78.97,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 10.5,
+    "channel": "acoustic",
+    "score_sigma": 74.01,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 11.0,
+    "channel": "acoustic",
+    "score_sigma": 52.15,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 11.5,
+    "channel": "acoustic",
+    "score_sigma": 68.94,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 12.0,
+    "channel": "acoustic",
+    "score_sigma": 47.99,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 12.5,
+    "channel": "acoustic",
+    "score_sigma": 77.14,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 13.0,
+    "channel": "acoustic",
+    "score_sigma": 70.24,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 13.5,
+    "channel": "acoustic",
+    "score_sigma": 56.04,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 14.0,
+    "channel": "acoustic",
+    "score_sigma": 46.74,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 14.5,
+    "channel": "acoustic",
+    "score_sigma": 57.7,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 15.0,
+    "channel": "acoustic",
+    "score_sigma": 31.03,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 15.5,
+    "channel": "acoustic",
+    "score_sigma": 91.03,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 16.0,
+    "channel": "acoustic",
+    "score_sigma": 81.5,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 16.5,
+    "channel": "acoustic",
+    "score_sigma": 68.01,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 17.0,
+    "channel": "acoustic",
+    "score_sigma": 67.46,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 17.5,
+    "channel": "acoustic",
+    "score_sigma": 80.62,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 18.0,
+    "channel": "acoustic",
+    "score_sigma": 70.18,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 18.5,
+    "channel": "acoustic",
+    "score_sigma": 68.23,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 19.0,
+    "channel": "acoustic",
+    "score_sigma": 92.68,
+    "likely_feature": "band_18-21kHz"
+  },
+  {
+    "time_s": 19.5,
+    "channel": "acoustic",
+    "score_sigma": 77.22,
+    "likely_feature": "band_18-21kHz"
+  }
+]
